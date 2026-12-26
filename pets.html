@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet the dogs, cats, and small pets available for adoption at New RC Pet Shop.">
+  <title>Pets | New RC Pet Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html" aria-label="New RC Pet Shop">
+        <img src="rc-pet-shop-logo.png" alt="RC Pet Shop logo" style="width: 190px; height: auto; display: block;">
+        New RC Pet Shop
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="pets.html" aria-current="page">Pets</a></li>
+          <li class="nav-cta"><a class="btn btn-coral" href="pets.html">Get a friend</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="eyebrow">Ready for a home</span>
+        <h1>Meet your new best friend.</h1>
+        <p class="lede">Every pet here has been health-checked and temperament-matched. Filter by species, then come and say hello in person.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0;" aria-labelledby="pets-heading">
+      <div class="container">
+        <h2 id="pets-heading" class="sr-only">Available pets</h2>
+        <div class="filter-bar" role="group" aria-label="Filter pets by type">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All pets</button>
+          <button class="filter-btn" type="button" data-filter="dog" aria-pressed="false">Dogs</button>
+          <button class="filter-btn" type="button" data-filter="cat" aria-pressed="false">Cats</button>
+          <button class="filter-btn" type="button" data-filter="small" aria-pressed="false">Small pets</button>
+        </div>
+        <p id="pet-results" class="sr-only" role="status" aria-live="polite">6 friends found</p>
+
+        <div class="pet-grid">
+          <article class="pet-card reveal" data-type="dog">
+            <div class="pet-photo">
+              <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=700&q=85" alt="A beagle sitting outdoors" width="700" height="525" loading="lazy">
+              <span class="pet-tag">Dog</span><span class="pet-status">Available</span>
+            </div>
+            <div class="pet-body">
+              <div class="pet-meta"><span>Beagle · 2 years</span><span>Male</span></div>
+              <h3>Biscuit</h3>
+              <p>Playful, food-motivated, and gentle with children. Best in a home with a garden.</p>
+              <div class="pet-actions"><a class="btn btn-primary btn-small" href="tel:+15550142026">Book a meet</a><span>📍 Green Park</span></div>
+            </div>
+          </article>
+
+          <article class="pet-card reveal" data-type="cat">
+            <div class="pet-photo">
+              <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=700&q=85" alt="A grey tabby cat resting on a soft surface" width="700" height="525" loading="lazy">
+              <span class="pet-tag">Cat</span><span class="pet-status">Available</span>
+            </div>
+            <div class="pet-body">
+              <div class="pet-meta"><span>Tabby · 1 year</span><span>Female</span></div>
+              <h3>Mochi</h3>
+              <p>Calm and curious. Would thrive in a quiet apartment with a sunny window.</p>
+              <div class="pet-actions"><a class="btn btn-primary btn-small" href="tel:+15550142026">Book a meet</a><span>📍 Willow Lane</span></div>
+            </div>
+          </article>
+
+          <article class="pet-card reveal" data-type="small">
+            <div class="pet-photo">
+              <img src="https://images.unsplash.com/photo-1585110396000-c9ffd4e4b308?auto=format&fit=crop&w=700&q=85" alt="A fluffy white rabbit sitting in soft light" width="700" height="525" loading="lazy">
+              <span class="pet-tag">Small pet</span><span class="pet-status">Available</span>
+            </div>
+            <div class="pet-body">
+              <div class="pet-meta"><span>Rabbit · 8 months</span><span>Female</span></div>
+              <h3>Clover</h3>
+              <p>Gentle and litter-trained. Needs a spacious indoor run and plenty of hay.</p>
+              <div class="pet-actions"><a class="btn btn-primary btn-small" href="tel:+15550142026">Book a meet</a><span>📍 Green Park</span></div>
+            </div>
+          </article>
+
+          <article class="pet-card reveal" data-type="dog">
+            <div class="pet-photo">
+              <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16?auto=format&fit=crop&w=700&q=85" alt="A happy brown dog outdoors" width="700" height="525" loading="lazy">
+              <span class="pet-tag">Dog</span><span class="pet-status">Available</span>
+            </div>
+            <div class="pet-body">
+              <div class="pet-meta"><span>Mixed breed · 3 years</span><span>Male</span></div>
+              <h3>Pepper</h3>
+              <p>An easy-going walking buddy who knows his basics and loves a good sniffari.</p>
+              <div class="pet-actions"><a class="btn btn-primary btn-small" href="tel:+15550142026">Book a meet</a><span>📍 Green Park</span></div>
+            </div>
+          </article>
+
+          <article class="pet-card reveal" data-type="cat">
+            <div class="pet-photo">
+              <img src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=700&q=85" alt="A green-eyed cat looking at the camera" width="700" height="525" loading="lazy">
+              <span class="pet-tag">Cat</span><span class="pet-status">Available</span>
+            </div>
+            <div class="pet-body">
+              <div class="pet-meta"><span>Domestic shorthair · 4 years</span><span>Male</span></div>
+              <h3>Olive</h3>
+              <p>A mellow lap cat who prefers a peaceful home and a soft blanket.</p>
+              <div class="pet-actions"><a class="btn btn-primary btn-small" href="tel:+15550142026">Book a meet</a><span>📍 Willow Lane</span></div>
+            </div>
+          </article>
+
+          <article class="pet-card reveal" data-type="small">
+            <div class="pet-photo">
+              <img src="https://images.unsplash.com/photo-1425082661705-1834bfd09dca?auto=format&fit=crop&w=700&q=85" alt="A small hamster peeking out from bedding" width="700" height="525" loading="lazy">
+              <span class="pet-tag">Small pet</span><span class="pet-status">Available</span>
+            </div>
+            <div class="pet-body">
+              <div class="pet-meta"><span>Hamster · 5 months</span><span>Female</span></div>
+              <h3>Pip</h3>
+              <p>Busy, brave, and always rearranging her cage. A delightful little character.</p>
+              <div class="pet-actions"><a class="btn btn-primary btn-small" href="tel:+15550142026">Book a meet</a><span>📍 Green Park</span></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="adopt-note reveal">
+          <span aria-hidden="true" style="font-size:1.5rem;">💛</span>
+          <p><strong>Not sure who's the one?</strong> Tell us about your home, routine, and experience. We'll suggest a few good matches and arrange a low-pressure visit.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">How adoption works</span>
+          <h2 id="process-heading">Simple, thoughtful, no pressure.</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card reveal"><div class="service-icon" aria-hidden="true">1</div><h3>Say hello</h3><p>Call or visit. We'll talk through your home, routine, and what you're hoping for.</p></article>
+          <article class="service-card reveal"><div class="service-icon" aria-hidden="true">2</div><h3>Meet & match</h3><p>Spend time with a few pets in our quiet room. Take your time; no same-day decisions needed.</p></article>
+          <article class="service-card reveal"><div class="service-icon" aria-hidden="true">3</div><h3>Home together</h3><p>We arrange a home check, share a care plan, and check in after 30 days.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html" aria-label="New RC Pet Shop home">
+            <img src="rc-pet-shop-logo.png" alt="RC Pet Shop logo" style="width: 190px; height: auto; display: block;"> New RC Pet Shop
+          </a>
+          <p>A neighbourhood pet shop with a big heart. We help families find healthy, happy companions and everything they need to thrive.</p>
+          <div class="socials">
+            <a href="#" aria-label="New RC Pet Shop on Instagram">📷</a>
+            <a href="#" aria-label="New RC Pet Shop on Facebook">f</a>
+            <a href="#" aria-label="New RC Pet Shop on YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Our story</a></li>
+            <li><a href="pets.html">Meet the pets</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Visit</h3>
+          <ul>
+            <li>18 Willow Lane, Green Park</li>
+            <li>Mon–Sat: 9am–7pm</li>
+            <li>Sun: 10am–4pm</li>
+            <li><a href="tel:+15550142026">+1 (555) 014-2026</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Good to know</h3>
+          <ul>
+            <li><a href="#">Adoption process</a></li>
+            <li><a href="#">Care guides</a></li>
+            <li><a href="#">Accessibility</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span data-year>2026</span> New RC Pet Shop Pet Shop. Made with care.</p>
+        <p>Every pet deserves a safe, loving home.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
